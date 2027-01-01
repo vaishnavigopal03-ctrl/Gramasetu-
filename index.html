@@ -276,8 +276,11 @@ function getLocation() {
       latitude = position.coords.latitude;
       longitude = position.coords.longitude;
 
-      document.getElementById("location").textContent =
-        "Location captured successfully!";
+      document.getElementById("location").innerHTML =
+    "Location captured successfully!<br>" +
+    "Latitude: " + latitude + "<br>" +
+    "Longitude: " + longitude + "<br>" +
+    '<a href="https://www.google.com/maps?q=' + latitude + ',' + longitude + '" target="_blank">View on Google Maps</a>';
     },
     function() {
       document.getElementById("location").textContent =
